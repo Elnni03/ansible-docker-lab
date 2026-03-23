@@ -1,0 +1,12 @@
+services:
+  node1:
+    build: .
+    ports:
+      - "2222:22"
+      - "8081:80"
+
+  node2:
+    build: .
+    ports:
+      - "2223:22"
+      - "8082:80"
